@@ -18,4 +18,4 @@ Pages re-deploys within 1–2 minutes.
 
 ## Author
 
-Mehdi Malekzade · Founder, VArgo · Search Architecture · [VArgo](https://medil0ne.github.io/) · Vancouver-headquartered.
+Mehdi Malekzade · Founder, VArgo · Search Architecture · [VArgo](https://vargoseo.com/) · Vancouver-headquartered.
